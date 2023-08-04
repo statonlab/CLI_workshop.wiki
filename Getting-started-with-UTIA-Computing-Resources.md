@@ -10,6 +10,7 @@ You must activate the PulseSecure VPN to connect remotely to the computing resou
 * If you have Windows 10
   * You have a [built in terminal called Powershell](https://docs.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell?view=powershell-7)
 * Some other version of windows or Powershell not working? 
+  * [[Using PowerShell for the first time]]
   * Try [mobaxterm](https://mobaxterm.mobatek.net/)
 
 ## SSH
