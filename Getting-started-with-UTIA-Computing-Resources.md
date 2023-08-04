@@ -16,7 +16,7 @@ You must activate the PulseSecure VPN to connect remotely to the computing resou
 ## SSH
 Time to try it out! At the command line prompt:
 ```
-ssh yourusername@centaur.ag.utk.edu
+ssh yourusername@sphinx.ag.utk.edu
 ```
 Wow, you are connected to a supercomputer miles away! (Well, like 1/2 mile away)
 
