@@ -8,5 +8,5 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 ### Agenda
 
-- [[Day 1]]
-- [[Day 2]]
+- [[Day 1]] - Thursday, August 10
+- [[Day 2]] - Friday, August 11
