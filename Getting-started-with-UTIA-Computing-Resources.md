@@ -12,20 +12,3 @@ You must activate the PulseSecure VPN to connect remotely to the computing resou
 * Some other version of windows or Powershell not working? 
   * [[Using PowerShell for the first time]]
   * Try [mobaxterm](https://mobaxterm.mobatek.net/)
-
-## SSH
-Time to try it out! At the command line prompt:
-```
-ssh yourusername@sphinx.ag.utk.edu
-```
-Wow, you are connected to a supercomputer miles away! (Well, like 1/2 mile away)
-
-## Access Spack system.
-
-Within your home directory, update your `.bash_profile` to add the following:
-
-```
-export SPACK_ROOT=/pickett_shared/spack
-PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
-. $SPACK_ROOT/share/spack/setup-env.sh
-```
