@@ -2,12 +2,12 @@
 
 |**Time**|**Lecture**                                 |**Lab**                      |**Instructor**|
 |:-      |:-                                          |:-                           |:-            |
-|9:00    | Summary and Setup                          |                             | Ryan         |
-|9:10    | UTIA-CR Orientation                        |                             | Matt         |
+|9:00    | Intros                                     |                             |              |
+|9:10    | [[01 Introducting the Shell]]              | [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)                            | Ryan   |
 |9:20    |                                            |                             |              |
-|9:30    | [[01 Introducting the Shell]]              | [SWC 1](https://swcarpentry.github.io/shell-novice/01-intro.html)                            | Ryan         |
+|9:30    | UTIA-CR Orientation                        |                             | Ryan         |
 |9:40    |                                            |                             |              |
-|9:50    |                                            |                             |              |
+|9:50    | Summary and Setup                          |                             |              |
 |10:00   | 10 minute break                            | :coffee:                    |              |
 |10:10   | [[02 Navigating Files and Directories]]    | [SWC 2](https://swcarpentry.github.io/shell-novice/02-filedir.html)                            | Trinity      |
 |10:20   |                                            |                             |              |
