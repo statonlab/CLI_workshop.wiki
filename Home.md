@@ -10,3 +10,5 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 - [[Day 1]] - Thursday, August 10
 - [[Day 2]] - Friday, August 11
+
+[Link to Software Carpentry](https://swcarpentry.github.io/shell-novice/)
