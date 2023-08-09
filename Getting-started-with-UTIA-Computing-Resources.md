@@ -2,7 +2,7 @@
 You'll need to first [create a Linux account through OIT](https://setuplinux.utk.edu/).
 
 You must activate the PulseSecure VPN to connect remotely to the computing resources.
-[Inctructions for activating the VPN](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/ArticleDet?ID=130338&_gl=1*7fviih*_ga*MTk5NzMwNDQxLjE2ODI0MzU2ODc.*_ga_275S8CRNYW*MTY4OTE2ODI4Mi40LjEuMTY4OTE2OTM5OC4wLjAuMA..)
+[Instructions for activating the VPN](https://utk.teamdynamix.com/TDClient/2277/OIT-Portal/KB/ArticleDet?ID=130338&_gl=1*7fviih*_ga*MTk5NzMwNDQxLjE2ODI0MzU2ODc.*_ga_275S8CRNYW*MTY4OTE2ODI4Mi40LjEuMTY4OTE2OTM5OC4wLjAuMA..)
 
 ## Get a shell on your laptop
 * If you have an Apple
