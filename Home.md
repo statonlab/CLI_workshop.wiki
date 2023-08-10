@@ -13,6 +13,7 @@ Course syllabus and content will be posted here as the course progresses. Be sur
 
 [Link to Software Carpentry](https://swcarpentry.github.io/shell-novice/)
 
+
 The directory we are using on sphinx:
 ```
 /pickett_shared/teaching/CLI_workshop
