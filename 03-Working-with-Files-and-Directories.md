@@ -9,3 +9,11 @@ export SPACK_ROOT=/pickett_shared/spack
 PATH=$PATH:$HOME/bin:$SPACK_ROOT/bin
 . $SPACK_ROOT/share/spack/setup-env.sh
 ```
+To put the path in your prompt:
+```
+export PS1="\w> "
+```
+To make rm ask " are you sure?", add this to the .bashrc:
+```
+alias rm='rm -i'
+```
