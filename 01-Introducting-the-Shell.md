@@ -4,6 +4,8 @@
 
 Feel free to follow along with the lecture slides at [this link](https://docs.google.com/presentation/d/1ExsgpX8hdpZwDh-WQslwdyuU4HJWruKX0pmedH5lCM0/edit?usp=share_link).
 
+[Link to pdf of the presentation](https://github.com/statonlab/CLI_workshop/blob/main/images/Command_Line_Workshop_Day_1.pdf)
+
 ## Logging in to Sphinx:
 
 If you haven't already, please be sure to follow the instructions on [Getting started with UTIA Computing Resources](https://github.com/statonlab/CLI_workshop/wiki/Getting-started-with-UTIA-Computing-Resources).
