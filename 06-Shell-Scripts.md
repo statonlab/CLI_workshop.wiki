@@ -42,6 +42,16 @@ This tells bash that cool_shell_script.sh takes a first positional argument call
 wc -l $1
 ```
 
+If you're not sure how many input files you want to use as positional arguments, you can just use the "@" symbol:
+
+```
+#!/usr/bin/bash
+
+# count the lines in any number of files
+
+wc -l $@
+
+```
 
 
 
