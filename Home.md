@@ -18,3 +18,5 @@ The directory we are using on sphinx:
 ```
 /pickett_shared/teaching/CLI_workshop
 ```
+
+Here is a non-exhaustive list of [[Most Commonly Used Commands]].
