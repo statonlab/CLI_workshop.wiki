@@ -26,7 +26,7 @@ Check the size of a folder.
 ```
 du -skh <folder_name>
 ```
-## Getting information about your fasta headers.
+## Getting information about your fasta files
 Check number of sequences in a file.
 ```
 grep -c '>' <fasta_filename.fasta>
