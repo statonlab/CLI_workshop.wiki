@@ -14,23 +14,23 @@ smem -k
 ```
 Check number of sequences in a file.
 ```
-grep -c '>' <fasta_filename>
+grep -c '>' <fasta_filename.fasta>
 ```
 Look at the first 5 fasta headers in a file.
 ```
-grep '>' <fasta_filename> | head -n 5
+grep '>' <fasta_filename.fasta> | head -n 5
 ```
 Compress a file.
 ```
-tar cvzf file.tar.gz file.txt
+tar cvzf <filename.tar.gz> <filename.txt>
 ```
 Decompress a file.
 ```
-tar xvzf file.tar.gz
+tar xvzf <filename.tar.gz>
 ```
 Check the size of a folder.
 ```
-du -skh <folder>
+du -skh <folder_name>
 ```
 Most of the jobs that you will end up running on the server will take much longer than a few minutes. To make sure that your job doesn't get killed because your connection timed out or temporarily get disconnected, you can run your job in a screen session. [This page](https://linuxize.com/post/how-to-use-linux-screen/) has a lot of helpful info if you want to read more about it, but below are the commands I use the most.
 
@@ -43,8 +43,10 @@ When you want to detach from this screen session, hold `ctrl` and `a`, release t
 screen -r <name>
 ```
 
-Awk is it's own programming language, but it is most known for it's super powerful one liners to manipulate text files. What I use awk the most for is filtering tab-separated or comma-separated files. There are a million ways to filter these, but one way I've been using it recently is to make a new tab-separated file with only rows were my first column matches my sixth column. This can be accomplished with:
+Awk is it's own programming language, but it is most known for it's super powerful one liners to manipulate text files. What I use awk the most for is filtering tab-separated or comma-separated files. There are a million ways to filter these, but one way I've been using it recently is to make a new tab-separated file with only rows in which my first column matches my sixth column. This can be accomplished with:
 ```
 awk '$1 == $6 {print $0}' <input_text_file> > <name_of_output_file>
 ```
-It's worth noting that an extension to awk has been created for parsing common biological files (i.e. fasta, fastq, etc.) and it's known as [bioawk](https://github.com/lh3/bioawk). It's also super powerful and worth looking into.
+It's worth noting that an extension to awk has been created for parsing common biological files (i.e. fasta, fastq, etc.) and it's known as [bioawk](https://github.com/lh3/bioawk). It's also super powerful and worth looking into too!
+
+Happy coding :)
